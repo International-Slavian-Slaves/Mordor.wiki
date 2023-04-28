@@ -1,8 +1,6 @@
 # Introduction
 
 **Welcome to the Mordor wiki!**
-***
-
 
 Mordor is an state-of-the-art solution that utilizes modern technology to provide fast, secure and reliable access management with accurate and effective employee time monitoring. Whether you're looking to improve time management, or enhance security, Mordor has you covered.
 
