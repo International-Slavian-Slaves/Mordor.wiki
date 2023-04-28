@@ -10,6 +10,6 @@ This documentation will provide you with all the information you need to get sta
 
 Mordor system comprises two main components:
 
-**RFID Readers:** These devices are installed at entry and exit points of the building. They read RFID cards or tags carried by personnel and record their entry and exit timestamps.
+    **RFID Readers:** These devices are installed at entry and exit points of the building. They read RFID cards or tags carried by personnel and record their entry and exit timestamps.
 
-**Web Interface:** This is the online platform that allows authorized users to monitor personnel status, view entry and exit records, and generate reports on time spent at the workplace.
+    **Web Interface:** This is the online platform that allows authorized users to monitor personnel status, view entry and exit records, and generate reports on time spent at the workplace.
