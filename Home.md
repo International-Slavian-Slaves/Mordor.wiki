@@ -1,5 +1,7 @@
+# Introduction
+
 Welcome to the Mordor wiki!
 
-Mordor is an innovative RFID solution that utilizes state-of-the-art technology to provide fast, accurate, and reliable tracking of assets. Whether you're looking to improve inventory management, streamline supply chain operations, or enhance security, Mordor has you covered.
+Mordor is an state-of-the-art solution that utilizes modern technology to provide fast, secure and reliable access management with accurate and effective employee time monitoring. Whether you're looking to improve time management, or enhance security, Mordor has you covered.
 
-In this wiki, you'll find all the information you need to get started with Mordor, including setup instructions, configuration guides, and detailed explanations of the features and functionality. Whether you're a seasoned RFID professional or just getting started, we hope this wiki will help you make the most of Mordor and achieve your goals.
+This documentation will provide you with all the information you need to get started with Mordor, including setup instructions, configuration guides, and detailed explanations of the features and functionality. Whether you're a professional or just getting started, we hope this wiki will help you make the most of Mordor and achieve your goals.
