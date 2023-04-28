@@ -10,3 +10,5 @@
 > ## [[Dashboard|Web Interface Features#Dashboard]]
 > ## [[Personnel List|Web Interface Features#Personnel List]]
 > ## [[Reports|Web Interface Features#Reports]]
+
+# **[[Troubleshooting and Support|Troubleshooting and Support]]**
