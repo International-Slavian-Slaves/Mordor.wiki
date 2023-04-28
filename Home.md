@@ -1,3 +1,4 @@
+![](https://ibb.co/yVDPk3K)
 # Introduction
 
 **Welcome to the Mordor wiki!**
