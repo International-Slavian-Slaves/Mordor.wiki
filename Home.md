@@ -1,4 +1,4 @@
-![](https://ibb.co/yVDPk3K)
+![](https://i.ibb.co/d7SMphX/image.png) Ryan Gosling - a proud user of Mordor
 # Introduction
 
 **Welcome to the Mordor wiki!**
